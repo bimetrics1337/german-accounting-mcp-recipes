@@ -1,0 +1,16 @@
+{
+  "name": "bimetrics-german-accounting-mcp-recipes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public workflow recipes, prompt playbooks, and offline German EN 16931 e-invoice examples for the bimetrics MCP server.",
+  "scripts": {
+    "test": "node --test tests/inspect-einvoice-xml.test.mjs",
+    "inspect:xrechnung": "node scripts/inspect-einvoice-xml.mjs examples/einvoice/sample-xrechnung-3.0-cii.xml",
+    "inspect:zugferd": "node scripts/inspect-einvoice-xml.mjs examples/einvoice/sample-zugferd-2.5-en16931-cii.xml"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

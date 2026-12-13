@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.bimetrics/accounting-mcp",
+  "title": "bimetrics Agent-First Accounting MCP",
+  "description": "Official remote MCP server for German GoBD accounting (309-311 tools, OAuth 2.1 + PKCE): receipts, bank matching, ZUGFeRD/XRechnung e-invoices, UStVA/ERiC validation, and DATEV EXTF preparation.",
+  "version": "2026.12.9",
+  "websiteUrl": "https://bimetrics.de/mcp",
+  "repository": {
+    "url": "https://github.com/bimetrics1337/german-accounting-mcp-recipes",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.bimetrics.de/mcp"
+    }
+  ]
+}
