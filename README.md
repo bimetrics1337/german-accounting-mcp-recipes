@@ -1,4 +1,6 @@
 # German Accounting MCP Recipes & E-Invoice Examples (bimetrics)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bimetrics1337-german-accounting-mcp-recipes-73e4dcc8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bimetrics1337-german-accounting-mcp-recipes-73e4dcc8)
+
 
 [![MCP Remote](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%7C%20OAuth%202.1-111827)](https://bimetrics.de/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
